@@ -1,0 +1,7 @@
+dataset,arch,seed,unit,C,pair,seed_f,other_f,S_hat,I_seed,I_other,one_minus_dI,rho,alpha,beta,M,tau_init,tau_final,decision
+cifar10,vgg16,0,features.0,64,merged,14,12,0.8828,0.9986,0.3837,0.3851,0.8209,0.7916,0.0169,0.7054,0.5,0.65,same cluster
+cifar10,vgg16,0,features.0,64,not_merged,14,61,0.7256,0.9986,0.5733,0.5747,0.8209,0.7916,0.0169,0.5841,0.5,0.65,different clusters
+cifar10,resnet18,0,layer1.0,64,merged,57,63,0.9587,0.499,0.3783,0.8794,0.5261,0.5272,0.0281,0.5301,0.5,0.5,same cluster
+cifar10,resnet18,0,layer1.0,64,not_merged,57,38,0.9116,0.499,0.1786,0.6796,0.5261,0.5272,0.0281,0.4996,0.5,0.5,different clusters
+cifar10,resnet18,0,layer4.1,512,merged,139,417,0.9033,0.2827,0.2345,0.9518,0.5361,0.5561,0.0166,0.5181,0.5,0.5,same cluster
+cifar10,resnet18,0,layer4.1,512,not_merged,139,116,0.8691,0.2827,0.1414,0.8587,0.5361,0.5561,0.0166,0.4975,0.5,0.5,different clusters

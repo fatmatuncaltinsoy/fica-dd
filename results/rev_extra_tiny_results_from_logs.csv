@@ -1,0 +1,19 @@
+stage,dataset,arch,seed,method,variant,baseline_acc,pre_ft_acc,pre_ft_acc_bnrecal,ft_ep1_acc,ft_acc,ft_best_test_info,params,reduction,n_units,widths,note
+tiny,tinyimagenet,resnet18,0,ft_only,,,,,,0.6196,,,0.0,0,,transcribed from the run log of rev_main_v2.py
+tiny,tinyimagenet,resnet18,0,fica,,,,,,0.6154,,,21.36,,,transcribed from the run log of rev_main_v2.py
+tiny,tinyimagenet,resnet18,0,kmeans0.75,,,,,,0.6123,,,24.37,8,,transcribed from the run log of rev_main_v2.py
+tiny,tinyimagenet,vgg16,0,ft_only,,,,,,0.5921,,,0.0,0,,transcribed from the run log of rev_main_v2.py
+tiny,tinyimagenet,vgg16,0,fica,,,,,,0.5893,,,2.24,,,transcribed from the run log of rev_main_v2.py
+tiny,tinyimagenet,vgg16,0,kmeans0.75,,,,,,0.5752,,,37.77,12,,transcribed from the run log of rev_main_v2.py
+tiny,tinyimagenet,resnet18,1,ft_only,,0.6307,,,,0.6246,,,0.0,0,,"transcribed from the run log (Kaggle, 14 Dec 2026)"
+tiny,tinyimagenet,resnet18,1,fica,,0.6307,0.3948,0.5117,,0.6215,,,25.77,4,,"transcribed from the run log (Kaggle, 14 Dec 2026)"
+tiny,tinyimagenet,resnet18,1,kmeans0.75,,0.6307,0.234,0.4053,,0.6151,,,24.37,8,,"transcribed from the run log (Kaggle, 14 Dec 2026)"
+tiny,tinyimagenet,vgg16,1,ft_only,,0.592,,,,0.5883,,,0.0,0,,"transcribed from the run log (Kaggle, 14 Dec 2026)"
+tiny,tinyimagenet,vgg16,1,fica,,0.592,0.1021,0.3488,,0.5791,,,3.58,6,,"transcribed from the run log (Kaggle, 14 Dec 2026)"
+tiny,tinyimagenet,vgg16,1,kmeans0.75,,0.592,0.0122,0.0556,,0.5664,,,37.77,12,,"transcribed from the run log (Kaggle, 14 Dec 2026)"
+tiny,tinyimagenet,resnet18,2,ft_only,,0.6253,,,,0.6172,,,0.0,0,,"transcribed from the run log (Kaggle, 15-16 Dec 2026)"
+tiny,tinyimagenet,resnet18,2,fica,,0.6253,0.5111,0.58,,0.6166,,,1.52,4,,"transcribed from the run log (Kaggle, 15-16 Dec 2026)"
+tiny,tinyimagenet,resnet18,2,kmeans0.75,,0.6253,0.1933,0.391,,0.6142,,,24.37,8,,"transcribed from the run log (Kaggle, 15-16 Dec 2026)"
+tiny,tinyimagenet,vgg16,2,ft_only,,0.5911,,,,0.5875,,,0.0,0,,"transcribed from the run log (Kaggle, 15-16 Dec 2026)"
+tiny,tinyimagenet,vgg16,2,fica,,0.5911,0.1178,0.4352,,0.587,,,2.68,5,,"transcribed from the run log (Kaggle, 15-16 Dec 2026)"
+tiny,tinyimagenet,vgg16,2,kmeans0.75,,0.5911,0.0048,0.0748,,0.5726,,,37.77,12,,"transcribed from the run log (Kaggle, 15-16 Dec 2026)"

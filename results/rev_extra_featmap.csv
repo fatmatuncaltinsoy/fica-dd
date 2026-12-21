@@ -1,0 +1,4 @@
+dataset,arch,seed,unit,C,Cp,cluster_members,weights,cos_merged_vs_members,relerr_sum_bnrecal,relerr_sum_eq20,relerr_wavg_bnrecal
+cifar10,vgg16,0,features.0,64,27,14 12 60 15,0.389 0.149 0.316 0.146,0.967 0.883 0.873 0.875,0.1572,0.172,0.5587
+cifar10,resnet18,0,layer1.0,64,53,57 63 18 9,0.354 0.268 0.189 0.188,0.915 0.717 0.687 0.763,0.121,0.1276,0.2008
+cifar10,resnet18,0,layer4.1,512,338,139 417 97 119,0.317 0.263 0.273 0.147,0.587 0.739 0.903 0.602,0.3104,0.3299,0.4299
