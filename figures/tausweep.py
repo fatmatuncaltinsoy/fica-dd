@@ -16,15 +16,16 @@ MAIN={('cifar10','resnet18'):(93.15,93.26),('cifar10','vgg16'):(91.88,91.93),
       ('cifar100','resnet18'):(73.18,73.74),('cifar100','vgg16'):(69.90,70.14)}
 fig,axs=plt.subplots(1,3,figsize=(7.0,2.5))
 for i,(ds,ar,name) in enumerate(S):
-    red=[];pre=[];lo=[];hi=[]
+    red=[];pre=[];lo=[];hi=[];plo=[];phi=[]
     for t in T:
         sel=[r for r in R if r['dataset']==ds and r['arch']==ar and abs(float(r['tau_min'])-t)<1e-9]
         v=[float(r['red']) for r in sel]
         p=[100*(float(r['preFT_BN'])-float(r['baseline'])) for r in sel]
-        red.append(np.mean(v)); lo.append(min(v)); hi.append(max(v)); pre.append(np.mean(p))
+        red.append(np.mean(v)); lo.append(min(v)); hi.append(max(v)); pre.append(np.mean(p)); plo.append(min(p)); phi.append(max(p))
     kw=dict(color=COL[i],marker=MK[i],ls=LS[i],lw=1.3,ms=4.5,mec='white',mew=0.7,label=name,zorder=3)
     axs[0].fill_between(T,lo,hi,color=COL[i],alpha=0.12,lw=0,zorder=1)
     axs[0].plot(T,red,**kw)
+    axs[1].fill_between(T,plo,phi,color=COL[i],alpha=0.12,lw=0,zorder=1)
     axs[1].plot(T,pre,**kw)
     fx=[];fy=[]
     f,c=MAIN[(ds,ar)]
